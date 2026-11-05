@@ -1,7 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <awards>
-
+    <award>
+        <year>2026</year>
+        <link>https://www.mihailungu.com/achievements/Certificat_PRO_Integritate_Lungu_Mihai.png</link>
+        <title_ro>Certificat de integritate academică</title_ro>
+        <title_ru>Сертификат академической честности</title_ru>
+        <title_en>Academic Integrity Certificate</title_en>
+        <description_ro>se acordă studentului Lungu Mihai pentru finalizarea cu succes a quiz-ului online de integritate academică, obținând 16 din 16 răspunsuri corecte (100%), în cadrul proiectului LEVEL UPSC 2.0, organizat de Senatul Studențesc UPSC.</description_ro>
+        <description_ru>вручается студенту Lungu Mihai за успешное прохождение онлайн-викторины по академической честности, набравшему 16 правильных ответов из 16 (100%), в рамках проекта LEVEL UPSC 2.0, организованного Студенческим сенатом UPSC.</description_ru>
+        <description_en>is awarded to student Lungu Mihai for successfully completing the online academic integrity quiz, achieving 16 out of 16 correct answers (100%), within the LEVEL UPSC 2.0 project, organized by the UPSC Student Senate.</description_en>
+    </award>
     <award>
         <year>2026</year>
         <link>https://www.mihailungu.com/achievements/certificat_lm_concurs_matematica.png</link>
