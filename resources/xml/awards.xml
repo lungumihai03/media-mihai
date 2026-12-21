@@ -3,6 +3,16 @@
 <awards>
     <award>
         <year>2026</year>
+        <link>https://www.mihailungu.com/achievements/Steam_ICT_2026_page-0022.jpg</link>
+        <title_ro>Certificat de participare – A VI-a Conferință Științifică Internațională „Abordări inter/transdisciplinare în predarea științelor reale (conceptul STEAM)”</title_ro>
+        <title_ru>Сертификат участника – VI Международная научная конференция «Интер/трансдисциплинарные подходы к преподаванию естественных наук (концепция STEAM)»</title_ru>
+        <title_en>Certificate of Participation – 6th International Scientific Conference "Inter/Transdisciplinary Approaches in Teaching Real Sciences (STEAM Concept)"</title_en>
+        <description_ro>Se acordă lui Mihai Lungu pentru prezentarea lucrării științifice „Algoritm de criptare Markovian cu proceduri de codificare dublă a mesajului” în cadrul celei de-a VI-a Conferințe Științifice Internaționale „Abordări inter/transdisciplinare în predarea științelor reale (conceptul STEAM)”, dedicată memoriei profesorului universitar Eugeniu Gheorghiță, organizată de Facultatea de Fizică, Matematică și Tehnologii Informaționale a Universității Pedagogice de Stat „Ion Creangă” din Chișinău. Valoare: 5 credite.</description_ro>
+        <description_ru>Выдан Mihai Lungu за представление научной работы «Марковский алгоритм шифрования с процедурами двойного кодирования сообщений» на VI Международной научной конференции «Интер/трансдисциплинарные подходы к преподаванию естественных наук (концепция STEAM)», посвящённой памяти профессора университета Еуджениу Георгицэ, организованной факультетом физики, математики и информационных технологий Государственного педагогического университета имени Иона Крянгэ в Кишинёве. Начислено 5 кредитов.</description_ru>
+        <description_en>Awarded to Mihai Lungu for presenting the scientific paper "Markovian Encryption Algorithm with Double Message Encoding Procedures" at the 6th International Scientific Conference "Inter/Transdisciplinary Approaches in Teaching Real Sciences (STEAM Concept)", dedicated to the memory of University Professor Eugeniu Gheorghiță, organized by the Faculty of Physics, Mathematics, and Information Technologies of "Ion Creangă" State Pedagogical University in Chișinău, Republic of Moldova. Awarded 5 credits.</description_en>
+</award>
+    <award>
+        <year>2026</year>
         <link>https://www.mihailungu.com/achievements/Certificat_absolvire_Lungu_Mihai.png</link>
         <title_ro>Certificat de absolvire – Securitatea Informației pentru administratorii de sistem</title_ro>
         <title_ru>Сертификат об окончании курса «Информационная безопасность для системных администраторов»</title_ru>
