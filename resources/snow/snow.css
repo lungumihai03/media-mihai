@@ -1,0 +1,26 @@
+/*
+ * snow.css
+ * Stiluri pentru efectul de ninsoare și acumulare de zăpadă.
+ *
+ * Include acest fișier în <head>:
+ * <link rel="stylesheet" href="css/snow.css">
+ */
+
+#snow-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 9999;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* Respectă setarea sistemului pentru reducerea animațiilor.
+   Logica de reducere a numărului de fulgi este în snow.js. */
+@media (prefers-reduced-motion: reduce) {
+  #snow-overlay {
+    /* Canvas-ul rămâne funcțional, dar animația este redusă din JS. */
+  }
+}
